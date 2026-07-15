@@ -105,7 +105,7 @@ versus current availability. Power BI connects to these views.
 3. **Start the producer**:
    ```bash
    cd producer
-   cp config.example.py config.py   # then fill in your values
+   cp config.example.py config.py   
    pip install -r requirements.txt
    python producer.py
    ```
